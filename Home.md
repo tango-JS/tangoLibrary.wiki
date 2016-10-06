@@ -18,3 +18,7 @@ The aim of this project is simple;
 Build an extensive library of angular2 / ionic2 components. We have an exhaustive list of ideas that we hope, we can bring to life. To the point where, you can build your own app with just using tangoComponents. From login, file uploads, chat systems (real time), payment gateways etc .. as I said, exhaustive list.
 
 Eventually (when we figure out how / learn), we will want to create a CLI where you can easily bootstrap some components to build your 'tangoApp'. Thats somewhere further along in the pipeline.
+
+UI Inspiration:
+Our inspiration for UI will come from [dribbble](https://dribbble.com/)
+
