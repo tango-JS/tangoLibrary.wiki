@@ -1,17 +1,17 @@
-Welcome to the tangoLibrary wiki!
+# Welcome to the tangoLibrary wiki!
 
-To Do:
+## To Do:
 
 1. Write a sensible wiki
 2. Build tango components
 
-FAQs:
+## FAQs:
 
 1. Why is FAQ the first section? - Just because
 2. Why the name Tango? - Hamdi (co-founder) once said; 'I want to combine my two passions, dancing and coding' .. and now we have, tangoJS
 3. Why ionic? - We love angular, we love ionic
 
-Project aim:
+## Project aim:
 
 The aim of this project is simple;
 
