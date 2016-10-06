@@ -3,8 +3,7 @@ Welcome to the tangoLibrary wiki!
 To Do:
 
 1. Write a sensible wiki
-2. Restructure project with issues and milestones
-3. Build tango components
+2. Build tango components
 
 FAQs:
 
